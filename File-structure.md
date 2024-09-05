@@ -4,8 +4,8 @@ root/
 ├─ sprouts/
 ├─ textures/
 ├─ api/
-├─ main.lua
 ├─ data/
+├─ main.lua
 ```
 
 
