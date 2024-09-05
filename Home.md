@@ -1,3 +1,3 @@
 # Welcome to the Potato-Engine wiki!
 
-Here will be all the docs and info
+Here will be stored all the docs and info
