@@ -1,10 +1,12 @@
+```
 root/
-- ├─ scripts/
-- ├─ sprouts/
-- ├─ textures/
-- ├─ api/
-- ├─ main.lua
-- ├─ data/
+├─ scripts/
+├─ sprouts/
+├─ textures/
+├─ api/
+├─ main.lua
+├─ data/
+```
 
 
 ## Thing to know :
